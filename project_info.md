@@ -209,6 +209,6 @@ Commands:
 
 => git add .
 
-=> git commit -m "Pushing the OLD repo login, signup and CRUD Code"
+=> git commit -m "Applied Logging Middleware to show Date and Time stamp for all routes"
 
 => git push origin master
